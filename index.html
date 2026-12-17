@@ -1,0 +1,133 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MakVet Stays | Short-Term Rental & Airbnb Co-Hosting in New York</title>
+  <script src="https://tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased">
+  <header class="border-b border-slate-800 bg-slate-900/80 backdrop-blur sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+      <div>
+        <span class="text-2xl font-extrabold text-emerald-400">MakVet Stays</span>
+        <span class="block text-xs text-slate-400">A Division of MALIK ANAS HOLDINGS LLC</span>
+      </div>
+      <a href="#contact" class="bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold px-5 py-2.5 rounded-lg transition">Get Free Property Audit</a>
+    </div>
+  </header>
+
+  <section class="max-w-6xl mx-auto px-6 py-20 text-center">
+    <span class="inline-block bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-sm font-semibold px-4 py-1.5 rounded-full mb-6">Upstate New York • Endicott • Binghamton • Ithaca • Syracuse</span>
+    <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight mb-6 leading-tight">
+      Turn Your New York Property Into a <span class="text-emerald-400">Hands-Free Airbnb Asset</span>
+    </h1>
+    <p class="text-lg md:text-xl text-slate-300 max-w-3xl mx-auto mb-10">
+      We provide 24/7 AI guest messaging, dynamic daily pricing, smart-lock automation, and turnover coordination—while Airbnb sends payouts directly to your bank account.
+    </p>
+    <div class="flex flex-wrap justify-center gap-4">
+      <a href="#calculator" class="bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold px-8 py-4 rounded-xl text-lg transition">Calculate Your Rental Income</a>
+      <a href="#how-it-works" class="bg-slate-800 hover:bg-slate-700 text-white font-semibold px-8 py-4 rounded-xl text-lg transition">How Co-Hosting Works</a>
+    </div>
+  </section>
+
+  <section id="calculator" class="max-w-4xl mx-auto px-6 py-12">
+    <div class="bg-slate-900 border border-slate-800 rounded-2xl p-8 shadow-2xl">
+      <h2 class="text-2xl md:text-3xl font-bold mb-2 text-center">New York Airbnb Revenue Estimator</h2>
+      <p class="text-slate-400 text-center mb-8">Estimate how much more your property can earn compared to a traditional long-term lease.</p>
+      <div class="grid md:grid-cols-2 gap-6 mb-8">
+        <div>
+          <label class="block text-sm font-medium text-slate-300 mb-2">City / Area in NY</label>
+          <select id="cityRate" onchange="calcRev()" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-4 py-3 text-white">
+            <option value="135">Endicott / Binghamton, NY ($135/night avg)</option>
+            <option value="165">Ithaca / Cornell Area, NY ($165/night avg)</option>
+            <option value="145">Syracuse, NY ($145/night avg)</option>
+            <option value="155">Rochester / Buffalo, NY ($155/night avg)</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-sm font-medium text-slate-300 mb-2">Bedrooms</label>
+          <select id="bedMult" onchange="calcRev()" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-4 py-3 text-white">
+            <option value="1.0">1 Bedroom</option>
+            <option value="1.35" selected>2 Bedrooms</option>
+            <option value="1.75">3 Bedrooms</option>
+            <option value="2.2">4+ Bedrooms</option>
+          </select>
+        </div>
+      </div>
+      <div class="grid md:grid-cols-3 gap-4 text-center bg-slate-950 p-6 rounded-xl border border-slate-800">
+        <div>
+          <span class="text-xs uppercase text-slate-400">Est. Gross Monthly Revenue</span>
+          <p id="grossOut" class="text-3xl font-extrabold text-white mt-1">$4,185</p>
+        </div>
+        <div>
+          <span class="text-xs uppercase text-slate-400">Owner Net Payout (75%)</span>
+          <p id="ownerOut" class="text-3xl font-extrabold text-emerald-400 mt-1">$3,139</p>
+        </div>
+        <div>
+          <span class="text-xs uppercase text-slate-400">Co-Hosting Fee (25%)</span>
+          <p id="feeOut" class="text-3xl font-extrabold text-slate-300 mt-1">$1,046</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how-it-works" class="max-w-6xl mx-auto px-6 py-16">
+    <h2 class="text-3xl font-bold text-center mb-12">Why Property Owners Partner With MakVet Stays</h2>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-slate-900 p-6 rounded-2xl border border-slate-800">
+        <h3 class="text-xl font-bold text-emerald-400 mb-3">1. Direct Owner Payouts</h3>
+        <p class="text-slate-300 text-sm leading-relaxed">Your Airbnb account stays 100% in your name. Airbnb sends your share directly to your bank account while our co-host fee is split automatically.</p>
+      </div>
+      <div class="bg-slate-900 p-6 rounded-2xl border border-slate-800">
+        <h3 class="text-xl font-bold text-emerald-400 mb-3">2. 24/7 AI Concierge & Pricing</h3>
+        <p class="text-slate-300 text-sm leading-relaxed">We respond to guest inquiries within 60 seconds, automate smart-lock check-in codes, and optimize nightly rates daily for maximum occupancy.</p>
+      </div>
+      <div class="bg-slate-900 p-6 rounded-2xl border border-slate-800">
+        <h3 class="text-xl font-bold text-emerald-400 mb-3">3. Local Turnover & Care</h3>
+        <p class="text-slate-300 text-sm leading-relaxed">Every checkout automatically dispatches vetted local cleaning teams in Broome & Tompkins counties so your home stays 5-star guest ready.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="max-w-3xl mx-auto px-6 py-16">
+    <div class="bg-slate-900 border border-slate-800 rounded-2xl p-8">
+      <h2 class="text-3xl font-bold text-center mb-2">Request a Free Revenue Projection</h2>
+      <p class="text-slate-400 text-center mb-8">Tell us about your property in New York and we will send a custom Airbnb & VRBO income report within 24 hours.</p>
+      <form action="https://formsubmit.co" method="POST" class="space-y-4">
+        <input type="hidden" name="_subject" value="New Property Owner Inquiry - MakVet Stays!" />
+        <input type="hidden" name="_captcha" value="false" />
+        <div class="grid md:grid-cols-2 gap-4">
+          <input type="text" name="Owner Name" required placeholder="Your Full Name" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-4 py-3 text-white" />
+          <input type="email" name="Owner Email" required placeholder="Email Address" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-4 py-3 text-white" />
+        </div>
+        <div class="grid md:grid-cols-2 gap-4">
+          <input type="tel" name="Phone" required placeholder="Phone Number" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-4 py-3 text-white" />
+          <input type="text" name="Property City" required placeholder="Property City (e.g., Binghamton, NY)" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-4 py-3 text-white" />
+        </div>
+        <textarea name="Details" rows="3" placeholder="Number of bedrooms, furnished or unfurnished, etc." class="w-full bg-slate-800 border border-slate-700 rounded-lg px-4 py-3 text-white"></textarea>
+        <button type="submit" class="w-full bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold py-4 rounded-xl text-lg transition">Send Free Property Audit Request</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="border-t border-slate-800 py-8 text-center text-slate-500 text-sm">
+    <p>© 2026 MakVet Stays — Operated by <strong>MALIK ANAS HOLDINGS LLC</strong> • 2006 E Main St, Endicott, NY 13760 • (607) 222-7048</p>
+    <p class="mt-1 text-xs">Short-Term Rental Marketing, Listing Optimization & Hospitality Consulting Services.</p>
+  </footer>
+
+  <script>
+    function calcRev() {
+      const rate = parseFloat(document.getElementById('cityRate').value);
+      const mult = parseFloat(document.getElementById('bedMult').value);
+      const gross = Math.round(rate * mult * 23);
+      const owner = Math.round(gross * 0.75);
+      const fee = gross - owner;
+      document.getElementById('grossOut').innerText = '$' + gross.toLocaleString();
+      document.getElementById('ownerOut').innerText = '$' + owner.toLocaleString();
+      document.getElementById('feeOut').innerText = '$' + fee.toLocaleString();
+    }
+    calcRev();
+  </script>
+</body>
+</html>

@@ -137,7 +137,7 @@
   </footer>
 
   <script>
-    document.getElementById("leadForm").action = "https://" + "formsubmit" + ".co/" + "malikanasholdingsllc" + "@" + "gmail.com";
+    document.getElementById("leadForm").onsubmit = function(e){ e.preventDefault(); const f = new FormData(e.target); const body = encodeURIComponent("Owner: "+f.get("Owner Name")+"\nEmail: "+f.get("Owner Email")+"\nPhone: "+f.get("Phone")+"\nCity: "+f.get("Property City")+"\nDetails: "+f.get("Details")); window.location.href = "mailto:malikanasholdingsllc@https://gmail.com" + encodeURIComponent("MakVet Stays Property Inquiry - " + f.get("Property City")) + "&body=" + body; alert("Thank you! Your property audit request is ready to send."); };
     function calcRev() {
       const rate = parseFloat(document.getElementById('cityRate').value);
       const mult = parseFloat(document.getElementById('bedMult').value);
@@ -152,5 +152,6 @@
   </script>
 </body>
 </html>
+
 
 
